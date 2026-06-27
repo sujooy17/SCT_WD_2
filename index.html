@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wine Red Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <div class="calculator-card fade-in">
+      <header class="calculator-header">
+        <div>
+          <p class="logo">WineCalc</p>
+          <p class="subtitle">Modern glass calculator</p>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+      </header>
+
+      <section class="display-panel">
+        <div class="history-panel" id="historyPanel">
+          <h3>History</h3>
+          <ul id="historyList"></ul>
+        </div>
+        <div class="screen" id="screen">
+          <div class="expression" id="expression"></div>
+          <div class="result" id="result">0</div>
+        </div>
+      </section>
+
+      <section class="button-grid" id="buttonGrid">
+        <button class="btn action" data-action="clear">AC</button>
+        <button class="btn action" data-action="delete">DEL</button>
+        <button class="btn action" data-action="percent">%</button>
+        <button class="btn operator" data-value="/">÷</button>
+
+        <button class="btn number" data-value="7">7</button>
+        <button class="btn number" data-value="8">8</button>
+        <button class="btn number" data-value="9">9</button>
+        <button class="btn operator" data-value="*">×</button>
+
+        <button class="btn number" data-value="4">4</button>
+        <button class="btn number" data-value="5">5</button>
+        <button class="btn number" data-value="6">6</button>
+        <button class="btn operator" data-value="-">-</button>
+
+        <button class="btn number" data-value="1">1</button>
+        <button class="btn number" data-value="2">2</button>
+        <button class="btn number" data-value="3">3</button>
+        <button class="btn operator" data-value="+">+</button>
+
+        <button class="btn number span-two" data-value="0">0</button>
+        <button class="btn number" data-value=".">.</button>
+        <button class="btn equals" data-action="equals">=</button>
+      </section>
+
+      <footer class="calculator-footer">
+        <button class="btn small" id="copyButton">Copy Result</button>
+        <p class="note">Keyboard: Esc AC | Backspace DEL | Enter =</p>
+      </footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
